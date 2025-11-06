@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml-bindings
+        xmlns="https://jakarta.ee/xml/ns/jaxb"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://jakarta.ee/xml/ns/jaxb https://jakarta.ee/xml/ns/jaxb/bindingschema_3_0.xsd"
+        version="3.0"
+        xmlns:xjc="http://java.sun.com/xml/ns/jaxb/xjc"
+        jaxb:extensionBindingPrefixes="xjc"
+        jaxb:version="3.0">
+
+    <java-types>
+        <java-type name="com.example.banqueservice.model.Compte">
+            <xml-root-element name="compte"/>
+            <xml-type propOrder="id solde dateCreation type"/>
+            <xml-attribute name="id"/>
+        </java-type>
+        
+        <java-type name="com.example.banqueservice.model.TypeCompte">
+            <java-type-name>TypeCompte</java-type-name>
+            <enum-member name="COURANT" value="COURANT"/>
+            <enum-member name="EPARGNE" value="EPARGNE"/>
+        </java-type>
+    </java-types>
+
+</xml-bindings>

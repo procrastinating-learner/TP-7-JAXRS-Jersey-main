@@ -1,0 +1,6 @@
+com\example\banqueservice\BanqueServiceApplication.class
+com\example\banqueservice\model\Compte.class
+com\example\banqueservice\config\JerseyConfig.class
+com\example\banqueservice\model\TypeCompte.class
+com\example\banqueservice\repository\CompteRepository.class
+com\example\banqueservice\rest\CompteRestJaxRSAPI.class
